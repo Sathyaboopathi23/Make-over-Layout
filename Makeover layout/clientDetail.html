@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MakeOver Artistry</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css?family=Roboto&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      font-family: 'Roboto', sans-serif; 
+      background-color: lightgrey;
+    }
+
+    .navbar {
+      background-color: #583150;
+      padding: 15px 0;
+    }
+
+    .navbar-brand {
+      font-weight: bold;
+      color: #f4c2d7 !important;
+      font-size: 1.5rem;
+    }
+
+    .nav-link {
+      color: #fff;
+      margin: 0 10px;
+      font-weight: 500;
+    }
+
+    .nav-link:hover {
+      color: #f4c2d7;
+    }
+
+  
+
+    footer {
+      background-color: #4c2c3a;
+      color: #fff;
+      padding: 50px 0;
+    }
+
+    footer h5 {
+      font-weight: bold;
+      margin-bottom: 15px;
+    }
+
+    footer ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    footer ul li {
+      margin-bottom: 8px;
+    }
+
+    footer ul li a {
+      text-decoration: none;
+      color: #d9b8cc;
+      transition: 0.3s;
+    }
+
+    footer ul li a:hover {
+      color: #fff;
+    }
+
+    .footer-icon {
+      color: #fff;
+      font-size: 1.3rem;
+      margin-right: 5px;
+    }
+
+    .footer-bottom {
+      text-align: center;
+      margin-top: 20px;
+      color: #d9b8cc;
+      font-size: 0.9rem;
+    }
+
+    h5 {
+      font-weight: 600;
+      margin-bottom: 15px;
+    }
+    .back-btn {
+      font-weight: 500;
+      color: #000;
+      text-decoration: none;
+    }
+       .container-box {
+      background-color: #fff;
+      border-radius: 10px;
+      padding: 40px;
+      margin: 50px auto;
+      max-width: 1000px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    }
+
+    hr {
+      border: 1px solid #000;
+      opacity: 0.8;
+      margin-bottom: 20px;
+    }
+
+    .form-section {
+      background: white;
+      border-radius: 10px;
+      padding: 30px;
+      
+    }
+
+    .account-banner {
+      background: #d9d9d9;
+      padding: 12px;
+      font-weight: 600;
+      margin-bottom: 25px;
+    }
+
+    .account-banner a {
+      color: #5b3cc4;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .form-control {
+      border-radius: 0;
+      box-shadow: none;
+      border: 1px solid black;
+    }
+
+    .phone-input {
+      display: flex;
+      gap: 8px;
+    }
+
+    .phone-input select {
+      width: 100px;
+      border: 1px solid black;
+    }
+
+    .btn-book {
+      background-color: #a899f0;
+      color: white;
+      font-weight: 600;
+      padding: 10px;
+      border: none;
+      border-radius: 5px;
+      width: 100%;
+      transition: all 0.3s ease;
+    }
+
+    .btn-book:hover {
+      background-color: #8e7be5;
+    }
+
+    .booking-summary {
+      background: white;
+      border-radius: 10px;
+      padding: 10px;
+      
+    }
+
+     
+  </style>
+</head>
+<body>
+
+  
+  <nav class="navbar navbar-expand-lg navbar-dark">
+    <div class="container">
+      <a class="navbar-brand" href="#"><img src="image/bueaty_lg2-removebg-preview.png" alt="logo" width="75"></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-between" id="navbarNav">
+        <ul class="navbar-nav">
+          <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="portfolio.html">Portfolio</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+
+        <form class="d-flex align-items-center search-box">
+          <input class="form-control me-2" type="search" placeholder="Search 🔍" style="background-color: lightgray;">
+          <a href="signup.html"><i class="bi bi-person fs-4 text-white"></i></a>
+          
+        </form>
+      </div>
+    </div>
+  </nav>
+
+  <div class="container-box">
+       <a href="package.html" class="back-btn">&larr; Back</a>
+    <div class="row">
+    
+      <div class="col-md-7">
+        <div class="form-section">
+          <h5>Client Details</h5>
+          <hr>
+          <p class="mb-2 fw-medium">Tell Us A Bit About Yourself</p>
+
+          <div class="account-banner">
+            Already Have An Account? <a href="#">Log In</a> For Faster Booking.
+          </div>
+
+          <form>
+            <div class="mb-3">
+              <label for="name" class="form-label">Name *</label>
+              <input type="text" class="form-control" id="name" >
+            </div>
+
+            <div class="mb-3">
+              <label for="email" class="form-label">Email *</label>
+              <input type="email" class="form-control" id="email">
+            </div>
+
+            <div class="mb-3">
+              <label for="phone" class="form-label">Phone Number</label>
+              <div class="phone-input">
+                <select class="form-select">
+                  <option selected>+91</option>
+                  <option>+1</option>
+                  <option>+44</option>
+                  <option>+61</option>
+                </select>
+                <input type="text" class="form-control" id="phone" >
+              </div>
+            </div>
+               <div class="mb-3">
+              <label for="street" class="form-label">Street *</label>
+              <input type="text" class="form-control" id="street">
+            </div>
+             <div class="mb-3">
+              <label for="floor" class="form-label">Apt. /Floor No.</label>
+              <input type="text" class="form-control" id="floor">
+            </div>
+             <div class="mb-3">
+              <label for="city" class="form-label">City *</label>
+              <input type="text" class="form-control" id="city">
+            </div>
+             <div class="mb-3">
+              <label for="state" class="form-label">State</label>
+              <input type="text" class="form-control" id="state">
+            </div>
+             <div class="mb-3">
+              <label for="message" class="form-label">Add Your Message</label>
+              <input type="text" class="form-control" id="street" style="height: 100px;">
+            </div>
+          </form>
+        </div>
+      </div>
+
+    
+      <div class="col-md-5">
+        <div class="booking-summary">
+          <h5>Booking Details</h5>
+          <hr>
+          <p class="mb-1 fw-medium">Bridal Makeup Luxury Package</p>
+          <p class="text-muted mb-2">Rs 25000 Negotiable</p>
+
+          <p class="fw-semibold mb-1">12 May 2025 At 2:30 AM</p>
+          <p class="mb-1">Client's Place</p>
+          <p class="mb-1">Admin</p>
+          <p class="mb-3">8 Hr</p>
+
+          <hr>
+          <h6 class="fw-semibold">Payment Details</h6>
+          <p>Rs 25000 Negotiable</p>
+
+          <hr>
+          <p >By completing your booking, you agree to receive related SMS notifications.</p>
+
+          <button class="btn-book mt-3">Book Now</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  
+  <footer>
+    <div class="container">
+      <div class="row text-center text-md-start">
+        <div class="col-md-3 mb-4">
+          <h5>Quick Links</h5>
+          <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Services</a></li>
+            <li><a href="#">Portfolio</a></li>
+            <li><a href="#">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="col-md-3 mb-4">
+          <h5>Services</h5>
+          <ul>
+            <li><a href="#">Mission</a></li>
+            <li><a href="#">Integrations</a></li>
+            <li><a href="#">Features</a></li>
+            <li><a href="#">Pricing</a></li>
+            <li><a href="#">Industries</a></li>
+          </ul>
+        </div>
+
+        <div class="col-md-3 mb-4">
+          <h5>Other Links</h5>
+          <ul>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Testimonials</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Cancellation & Refund</a></li>
+            <li><a href="#">Terms of Service</a></li>
+          </ul>
+        </div>
+
+        <div class="col-md-3 mb-4">
+          <h5>Contact Info</h5>
+          <p><i class="bi bi-geo-alt-fill footer-icon"></i> 8-2-686/DR/9, Banjara Hills, Hyderabad</p>
+          <p><i class="bi bi-telephone-fill footer-icon"></i> +91-869-011-0011</p>
+          <p><i class="bi bi-envelope-fill footer-icon"></i> bookingmyna@gmail.com</p>
+        </div>
+      </div>
+      <div style="border-bottom: 1px solid white;"></div>
+
+      <div class="footer-bottom mt-3 d-flex justify-content-between flex-wrap">
+        © 2008-2025 Makeover booking service. All Rights Reserved
+        <div>
+          <i class="bi bi-instagram footer-icon"></i>
+          <i class="bi bi-twitter footer-icon"></i>
+          <i class="bi bi-facebook footer-icon"></i>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

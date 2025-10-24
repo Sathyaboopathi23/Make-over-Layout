@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MakeOver Artistry</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css?family=Roboto&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      font-family: 'Roboto', sans-serif; 
+      background-color: lightgrey;
+    }
+
+    /* Navbar */
+    .navbar {
+      background-color: #583150;
+      padding: 15px 0;
+    }
+
+    .navbar-brand {
+      font-weight: bold;
+      color: #f4c2d7 !important;
+      font-size: 1.5rem;
+    }
+
+    .nav-link {
+      color: #fff !important;
+      margin: 0 10px;
+      font-weight: 500;
+    }
+
+    .nav-link:hover {
+      color: #f4c2d7 !important;
+    }
+
+    .search-box input {
+      border-radius: 10px;
+      border: none;
+      padding: 8px 15px;
+      
+    }
+   
+
+    .hero {
+      background-color: #E877CF;
+      color: white;
+      padding: 10px 0;
+    }
+
+   
+    .hero h1 {
+      font-weight: 700;
+      font-size: 2.2rem;
+    }
+
+    .hero p {
+      font-size: 1.1rem;
+    }
+
+    .hero img {
+      width: 100%;
+      border-radius: 10px;
+      object-fit: cover;
+    }
+
+     .hero1{
+      background-color: #E877CF;
+      padding: 30px 20px;
+      margin: 15px 20px;
+      border-radius: 10px;
+    }
+     .hero1 img {
+      width: 100%;
+      border-radius: 10px;
+      object-fit: cover;
+    }
+    .hero1 h1{
+      font-weight: bold;
+      font-size: 1.7rem;
+      text-align: center;
+    }
+
+    .hero1 ul li{
+      font-size: 1.2rem;
+    }
+
+    .btn-quote {
+      background-color:purple;
+      color: white;
+      border: none;
+      padding: 10px 25px;
+      font-weight: bold;
+      border-radius: 8px;
+    }
+
+    .btn-quote:hover {
+      background-color: #3a1e2a;
+    }
+
+    
+    @media (max-width: 767px) {
+      .hero {
+        text-align: center;
+      }
+    }
+
+     .service-card {
+      background-color: #9ee2f1;
+      text-align: center;
+      
+      padding: 40px 20px;
+     
+    }
+
+
+    .service-card h4 {
+      font-weight: 700;
+     
+      margin: 20px;
+    }
+
+    .divider {
+      width: 60px;
+      height: 3px;
+      background-color: #000;
+      margin: 0 auto 15px;
+    }
+
+    .book-btn {
+      background-color: #e6e1e1;
+      border: none;
+      color: #000;
+      font-weight: 600;
+      padding: 8px 20px;
+      border-radius: 6px;
+      transition: 0.3s;
+    }
+
+    .book-btn:hover {
+      background-color: #4c2c3a;
+      color: #fff;
+    }
+
+    .img-card img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+      
+    }
+
+    @media (max-width: 767px) {
+      .service-card {
+        padding: 25px;
+      }
+
+      .img-card img {
+        height: 250px;
+      }
+    }
+
+     .review-card {
+      background: #fff;
+      border: 1px solid #ddd;
+      border-radius: 12px;
+      padding: 30px 25px;
+      text-align: center;
+      border: 1px solid black;
+      
+    }
+
+
+
+    .review-card h5 {
+      font-weight: bold;
+      margin-top: 12px;
+      font-size: 1.5rem;
+    }
+
+    .review-card p {
+      margin-top: 10px;
+      font-weight: bold;
+      font-size: 1.1rem;
+    }
+
+    .rating {
+      color: orange;
+      font-size: 1.2rem;
+      text-align: left;
+    }
+
+    .user-icon {
+      width: 45px;
+      height: 45px;
+      background-color: #6556ae;
+      color: #fff;
+      font-weight: bold;
+      border-radius: 50%;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.2rem;
+    }
+
+    footer {
+      background-color: #4c2c3a;
+      color: #fff;
+      padding: 50px 0;
+    }
+
+    footer h5 {
+      font-weight: bold;
+      margin-bottom: 15px;
+    }
+
+    footer ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    footer ul li {
+      margin-bottom: 8px;
+    }
+
+    footer ul li a {
+      text-decoration: none;
+      color: #d9b8cc;
+      transition: 0.3s;
+    }
+
+    footer ul li a:hover {
+      color: #fff;
+    }
+
+    .footer-icon {
+      color: #fff;
+      font-size: 1.3rem;
+      margin-right: 5px;
+    }
+
+    .footer-bottom {
+      text-align: center;
+      margin-top: 20px;
+      color: #d9b8cc;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+
+  
+  <nav class="navbar navbar-expand-lg navbar-dark">
+    <div class="container">
+      <a class="navbar-brand" href="#"><img src="image/bueaty_lg2-removebg-preview.png" alt="logo" width="75">
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-between" id="navbarNav">
+        <ul class="navbar-nav">
+          <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="portfolio.html">Portfolio</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+
+        <form class="d-flex align-items-center search-box">
+          <input class="form-control me-2" type="search" placeholder="Search 🔍" style="background-color: lightgray;" >
+        
+          <a href="signup.html"><i class="bi bi-person fs-4 text-white"></i></a>
+        </form>
+      </div>
+    </div>
+  </nav>
+
+  
+  <section class="hero">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-md-7 mb-4 mb-md-0">
+          <h1>Quality Bridal Makeup &<br> Hair Styling Services</h1>
+          <p>Certified Professionals To Cater Your Bridal Makeup & Hairstyling Needs</p>
+          <button class="btn-quote mt-3" onclick="window.location.href='package.html'">Request Quote  &nbsp;  &gt;</button>
+        </div>
+        <div class="col-md-4">
+          <img src="image/face2-removebg-preview.png" alt="Bridal Makeup">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="row g-1 align-items-center">
+
+      
+        <div class="col-md-3">
+          <div class="service-card">
+            <div class="divider"></div>
+            <h4>BRIDAL MAKEUP</h4>
+            <button class="book-btn" onclick="window.location.href='package.html'">BOOK NOW</button>
+          </div>
+        </div>
+        <div class="col-md-3">
+          <div class="img-card">
+            <img src="image/bridel2.jpeg" alt="Bridal Makeup">
+          </div>
+        </div>
+
+        
+        <div class="col-md-3">
+          <div class="service-card">
+            <div class="divider"></div>
+            <h4>PARTY MAKEUP</h4>
+            <button class="book-btn" onclick="window.location.href='package.html'">BOOK NOW</button>
+          </div>
+        </div>
+        <div class="col-md-3">
+          <div class="img-card">
+            <img src="image/party w2.jpg" alt="Party Makeup">
+          </div>
+        </div>
+
+    
+        <div class="col-md-3">
+          <div class="service-card">
+            <div class="divider"></div>
+            <h4>HAIR STYLING</h4>
+            <button class="book-btn" onclick="window.location.href='package.html'">BOOK NOW</button>
+          </div>
+        </div>
+        <div class="col-md-3">
+          <div class="img-card">
+            <img src="image/hairst.jpg" alt="Hair Styling">
+          </div>
+        </div>
+
+       
+        <div class="col-md-3">
+          <div class="service-card">
+            <div class="divider"></div>
+            <h4>SAREE DRAPING</h4>
+            <button class="book-btn" onclick="window.location.href='package.html'">BOOK NOW</button>
+          </div>
+        </div>
+        <div class="col-md-3">
+          <div class="img-card">
+            <img src="image/saree drap.jpg" alt="Saree Draping">
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+    <section class="hero1">
+    <div class="container">
+      <div class="row align-items-center">
+          <div class="col-md-4">
+          <img src="image/makeover-removebg-preview.png" alt="Bridal Makeup">
+        </div>
+        <div class="col-md-7 mb-4 mb-md-0">
+          <h1>Why Choose Us?  </h1>
+          <ul><li>Industry Standary Quality Products</li>
+          <li>Bridal Makeup And HairStyling Services Provided By Friendly Certified Professionals with Advanced Techniques</li>
+        <li>Certified Bridal Makup and Hairstyling Professionals At Affordable Budgets</li></ul>
+        </div>
+      
+      </div>
+    </div>
+  </section>
+
+  <section class="d-flex m-3"> 
+<img src="image/bueaty_pr2-removebg-preview.png" alt="lipstick1">
+<div class="container" style="background-color: white;max-width: 600px;">
+  <div class="container" style="background-color: #A9DFED;margin: 10px auto;padding: 20px 30px;">
+    <h1 style="font-size: 1.7rem;font-weight: bold;">Bridal Makeup Luxury Package</h1>
+    <p>Indulge In Bridal Elegance: Experience Our Luxury Makup Package!</p>
+    <div style="border-bottom: 2px solid white;"></div>
+    <p style="color: white; margin: 20px auto;font-weight: bold;font-size: 1.2rem;">8 Hr</p>
+    <p style="color: white;font-weight: bold;font-size: 1.2rem;">Rs 25000 Negotiable</p>
+    <button class="btn" style="background-color: rgb(236, 231, 231);" onclick="window.location.href='package.html'">Request To Book</button>
+  </div>
+   <div class="container" style="background-color: #A9DFED;margin: 10px auto;padding: 20px 30px;">
+    <h1 style="font-size: 1.7rem;font-weight: bold;">Bridal Makeup Premium Package</h1>
+    <p>Indulge In Bridal Elegance: Experience Our Premium Makup Package!</p>
+    <div style="border-bottom: 2px solid white;"></div>
+    <p style="color: white; margin: 10px auto;font-weight: bold;font-size: 1.2rem;">6 Hr</p>
+    <p style="color: white;font-weight: bold;font-size: 1.2rem;">Rs 20000 Negotiable</p>
+    <button class="btn" style="background-color: rgb(236, 231, 231);" onclick="window.location.href='package.html'">Request To Book</button>
+  </div>
+</div>
+<img src="image/bueaty_pr-removebg-preview.png" alt="">
+  </section>
+   <section class="py-5">
+    <div class="container">
+      <div class="row g-4">
+
+        <div class="col-md-4">
+          <div class="review-card">
+            <h4>4.7</h4>
+            <div class="rating text-center">★★★★★</div>
+            <h5>Google Overall Rating</h5>
+            <h5>Booking Myna</h5>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="review-card">
+            <div class="d-flex inline-flex">
+            <div class="user-icon me-2">M</div>
+            <h5>Manoj Ponda</h5></div>
+            <div class="rating">★★★★★</div>
+            <p>Very Quick Response With Good Artist</p>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="review-card">
+            <div class="d-flex inline-flex"><div class="user-icon me-2">S</div>
+            <h5>Shanvi Sharav</h5></div>
+            
+            <div class="rating">★★★★★</div>
+            <p>Very Quick Response With Good Artist</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <div class="row text-center text-md-start">
+        <div class="col-md-3 mb-4">
+          <h5>Quick Links</h5>
+          <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Services</a></li>
+            <li><a href="#">Protfolio</a></li>
+            <li><a href="#">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="col-md-3 mb-4">
+          <h5>Services</h5>
+          <ul>
+            <li><a href="#">Mission</a></li>
+            <li><a href="#">Integrations</a></li>
+            <li><a href="#">Features</a></li>
+            <li><a href="#">Pricing</a></li>
+            <li><a href="#">Industries</a></li>
+          </ul>
+        </div>
+
+        <div class="col-md-3 mb-4">
+          <h5>Other Links</h5>
+          <ul>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Testimonials</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Cancellation and Refund</a></li>
+            <li><a href="#">Terms of Service</a></li>
+          </ul>
+        </div>
+
+        <div class="col-md-3 mb-4">
+          <h5>Contact Info</h5>
+          <p>
+            <i class="bi bi-geo-alt-fill footer-icon"></i>
+            8-2-686/DR/9, Banjara Hills, 
+            Hyderabad, Telangana 500034
+          </p>
+            <p>
+            <i class="bi bi-telephone-fill footer-icon"></i>
+          +91-869-011-0011
+          </p>
+             <p>
+            <i class="bi bi-envelope-fill footer-icon"></i>
+          bookingmyna@gmail.com
+          </p>
+        </div>
+      </div>
+      <div style="border-bottom: 1px solid white;"></div>
+
+      <div class="footer-bottom mt-3 d-flex justify-content-between">
+        © 2008-2025 Makeover booking service. All Rights Reserved
+        <div>
+          <i class="bi bi-instagram footer-icon"></i>
+          <i class="bi bi-twitter footer-icon"></i>
+          <i class="bi bi-twitter-x footer-icon"></i>
+          <i class="bi bi-facebook footer-icon"></i>
+        </div>
+      </div>
+    </div>
+  </footer>   
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
